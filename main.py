@@ -32,3 +32,4 @@ if __name__ == "__main__":
 
 # Second revision Dec 26: the cut-off ending is the joke;
 # the line dies exactly where it should.
+# Third pass Dec 26: ran it, output unchanged.
